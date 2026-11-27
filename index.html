@@ -6,19 +6,19 @@
 <title>Chicca Porta — Book Design & Crafts</title>
 <meta name="description" content="Custom book cover design, bookmarks, printable stationery, stickers, creative journals and bespoke graphics by Chicca Porta.">
 <link rel="canonical" href="https://chiccabookdesign.com">
-<link rel="preconnect" href="https://bunny.net">
-<link href="https://bunny.net/css?family=lexend:300,400,500,600&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.bunny.net">
+<link href="https://bunny.net" rel="stylesheet">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":"Chicca Porta — Book Design & Crafts","url":"https://chiccabookdesign.com","email":"studio@chiccabookdesign.com","telephone":"+393516421791","address":{"@type":"PostalAddress","addressLocality":"Moncalieri","addressRegion":"Piemonte","addressCountry":"IT"},"aggregateRating":{"@type":"AggregateRating","ratingValue":"5","reviewCount":"3"}}</script>
 <style>
 :root{--bg:#FAF8F5;--card:#F2EFE9;--ink:#141414;--mut:#5A554E;--gold:#C5A059;--g2:#DFC68E;--bd:#E4DFD5}
-*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
-body{font-family:'Lexend',sans-serif;font-weight:300;font-size:15px;line-height:1.7;color:var(--ink);background:var(--bg)}
+*{box-sizing:border-box;margin:0;padding:0;font-family:'Lexend',sans-serif}html{scroll-behavior:smooth}
+body{font-weight:300;font-size:15px;line-height:1.7;color:var(--ink);background:var(--bg)}
 header{position:sticky;top:0;z-index:50;background:rgba(250,248,245,.95);backdrop-filter:blur(8px);border-bottom:1px solid var(--bd)}
 .nav{max-width:1080px;margin:0 auto;padding:14px 20px;display:flex;justify-content:space-between;align-items:center}
 .brand{font-weight:600;font-size:17px;text-decoration:none;color:var(--ink)}.brand span{color:var(--gold)}
 .links{display:flex;align-items:center;gap:16px}.links a{text-decoration:none;color:var(--mut);font-size:13px}
 .ltog{display:inline-flex;border:1px solid var(--ink);border-radius:99px;overflow:hidden}
-.lbtn{background:0;border:0;padding:5px 12px;font-family:inherit;font-size:12px;font-weight:500;cursor:pointer;color:var(--ink)}
+.lbtn{background:0;border:0;padding:5px 12px;font-size:12px;font-weight:500;cursor:pointer;color:var(--ink)}
 .lbtn.act{background:var(--ink);color:var(--bg)}
 .hero{background:var(--ink);color:var(--bg);padding:68px 20px 76px;text-align:center;border-bottom:3px solid var(--gold)}
 .hero-in{max-width:740px;margin:0 auto}
@@ -34,13 +34,14 @@ main{max-width:1080px;margin:0 auto;padding:60px 20px}
 .cs{font-weight:500;font-size:19px;color:var(--gold);margin-bottom:14px}
 .cd{max-width:720px}
 .split{display:grid;grid-template-columns:1fr 1.2fr;gap:36px;align-items:center}
+.split.rev-col{grid-template-columns:1.2fr 1fr}
 .frm{background:var(--card);border:1px solid var(--bd);border-radius:6px;overflow:hidden}
 .frm img{width:100%;height:auto;display:block;object-fit:cover}
 .bk{aspect-ratio:2/3;max-width:330px;margin:0 auto}.sq{aspect-ratio:4/3}
 .lbl{margin:32px 0 12px;font-size:12px;font-weight:500;letter-spacing:.1em;text-transform:uppercase;color:var(--mut)}
 .strip{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}.strip .frm{aspect-ratio:2/3}
-.g2{display:grid;grid-template-columns:repeat(2,1fr);gap:24px;margin-top:22px}.g2.top{margin:0 0 22px}
-.g3{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:22px}
+.g2{display:grid;grid-template-columns:repeat(2,1fr);gap:24px;margin-top:24px}
+.g3{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:24px}
 .card h4{font-weight:500;font-size:19px;margin:12px 0 4px}.card p{font-size:14px;color:var(--mut)}
 .rev{background:var(--card);border:1px solid var(--bd);border-radius:8px;padding:36px 24px;margin-top:16px}
 .revh{text-align:center;margin-bottom:24px}.revh h3{font-weight:600;font-size:25px}.revh span{color:var(--gold);font-size:14px;font-weight:500}
@@ -54,13 +55,13 @@ footer{background:var(--ink);color:var(--bg);padding:60px 20px 36px;border-top:3
 .soc{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-bottom:32px}
 .pill{padding:9px 16px;border:1px solid #3A3732;border-radius:99px;color:var(--bg);text-decoration:none;font-size:13px}
 .copy{font-size:12px;color:#8A847C}
-.pbtn{background:0;border:0;color:#B5AFA6;text-decoration:underline;font-family:inherit;font-size:12px;cursor:pointer;margin-left:6px}
+.pbtn{background:0;border:0;color:#B5AFA6;text-decoration:underline;font-size:12px;cursor:pointer;margin-left:6px}
 .mod{display:none;position:fixed;inset:0;z-index:100;background:rgba(20,20,20,.78);padding:20px;align-items:center;justify-content:center}.mod.open{display:flex}
 .mbox{background:var(--bg);color:var(--ink);max-width:540px;width:100%;border-radius:8px;padding:24px;text-align:left;max-height:85vh;overflow-y:auto}
 .mbox h3{font-weight:600;font-size:19px;margin-bottom:10px}.mbox p{font-size:13px;color:var(--mut);margin-bottom:10px;max-width:100%}
-.mclose{background:var(--ink);color:var(--bg);border:0;padding:8px 18px;border-radius:4px;font-family:inherit;font-size:13px;cursor:pointer}
+.mclose{background:var(--ink);color:var(--bg);border:0;padding:8px 18px;border-radius:4px;font-size:13px;cursor:pointer}
 [data-l="it"]{display:none}body.it [data-l="en"]{display:none}body.it [data-l="it"]{display:block}body.it span[data-l="it"],body.it a[data-l="it"],body.it button[data-l="it"]{display:inline-block}
-@media(max-width:820px){h1{font-size:27px}.ct{font-size:23px}.split,.g2,.g3{grid-template-columns:1fr}.strip{grid-template-columns:repeat(2,1fr)}.hm{display:none}}
+@media(max-width:820px){h1{font-size:27px}.ct{font-size:23px}.split,.split.rev-col,.g2,.g3{grid-template-columns:1fr}.strip{grid-template-columns:repeat(2,1fr)}.hm{display:none}}
 </style>
 </head>
 <body>
@@ -89,17 +90,17 @@ footer{background:var(--ink);color:var(--bg);padding:60px 20px 36px;border-top:3
 </article>
 
 <article class="blk">
-<div class="g2 top"><div class="frm sq"><img src="bookmarks-1.jpg" alt="Bookmarks"></div><div class="frm sq"><img src="stationery-2.jpg" alt="Stationery"></div></div>
 <h3 class="ct">Bookmarks &amp; Printable Stationery</h3><div class="cs" data-l="en">Ready-made or personalized</div><div class="cs" data-l="it">Pronti da stampare o personalizzati</div>
 <p class="cd" data-l="en">Creative paper goods and printable designs, including bookmarks, greeting cards, invitations and stationery. Explore original creations or request personalized designs, ready to download and print.</p>
 <p class="cd" data-l="it">Segnalibri, biglietti, inviti e cancelleria creativa: collezioni originali o grafiche personalizzate su richiesta, pronte da scaricare e stampare.</p>
+<div class="g2"><div class="frm sq"><img src="bookmarks-1.jpg" alt="Bookmarks"></div><div class="frm sq"><img src="stationery-2.jpg" alt="Stationery"></div></div>
 </article>
 <article class="blk">
-<div class="split"><div class="frm sq"><img src="stickers-main.jpg" alt="Stickers"></div><div>
+<div class="split rev-col"><div>
 <h3 class="ct">Stickers</h3><div class="cs" data-l="en">Ready-made or personalized</div><div class="cs" data-l="it">Collezioni originali o su richiesta</div>
 <p class="cd" data-l="en">Creative sticker designs, from original collections to personalized creations. Explore decorative stickers, illustrated designs and unique details to bring your journals, stationery and everyday objects to life.</p>
 <p class="cd" data-l="it">Adesivi illustrati e decorativi per diari, libri e cancelleria, disponibili sia in collezioni originali sia in versione personalizzata.</p>
-</div></div>
+</div><div class="frm sq"><img src="stickers-main.jpg" alt="Stickers"></div></div>
 </article>
 
 <article class="blk">
@@ -115,7 +116,7 @@ footer{background:var(--ink);color:var(--bg);padding:60px 20px 36px;border-top:3
 <article class="blk">
 <h3 class="ct">Custom Graphic Design</h3><div class="cs" data-l="en">Custom-designed digital graphics</div><div class="cs" data-l="it">Grafica digitale su misura</div>
 <p class="cd" data-l="en">A selection of custom visual projects created to promote books, products, services and creative businesses.</p>
-<p class="cd" data-l="it">Progetti visivi su misura per promuovere libri, prodotti, servizi e attività creative.</p>
+<p data-l="it">Progetti visivi su misura per promuovere libri, prodotti, servizi e attività creative.</p>
 <div class="g3">
 <div class="card"><div class="frm sq"><img src="graphic-print.jpg" alt="Printable Promotional Materials"></div><h4>Printable Promotional Materials</h4><p data-l="en">Flyers, postcards and event materials tailored to your visual identity.</p><p data-l="it">Cartoline, flyer e materiali stampabili coordinati alla tua identità visiva.</p></div>
 <div class="card"><div class="frm sq"><img src="graphic-social.jpg" alt="Social Media Graphics"></div><h4>Social Media Graphics</h4><p data-l="en">Cohesive templates, banners and visual storytelling assets for your online presence.</p><p data-l="it">Grafiche coordinate e contenuti visivi per curare la tua presenza online.</p></div>
@@ -126,9 +127,9 @@ footer{background:var(--ink);color:var(--bg);padding:60px 20px 36px;border-top:3
 <section class="rev" id="reviews">
 <div class="revh"><h3 data-l="en">Kind Words from Authors</h3><h3 data-l="it">Dicono di me</h3><span>5.0 ★ Verified Reviews on Talenteria.it</span></div>
 <div class="g3">
-<div class="rc"><div><div class="stars">★★★★★</div><p class="rt">Recensioni degli autori consultabili su Talenteria.it.</p></div><div class="ra">&mdash; Emilyes (Talenteria.it)</div></div>
-<div class="rc"><div><div class="stars">★★★★★</div><p class="rt">Recensioni degli autori consultabili su Talenteria.it.</p></div><div class="ra">&mdash; Antonella M. (Talenteria.it)</div></div>
-<div class="rc"><div><div class="stars">★★★★★</div><p class="rt">Recensioni degli autori consultabili su Talenteria.it.</p></div><div class="ra">&mdash; Autrice verificata (Talenteria.it)</div></div>
+<div class="rc"><div><div class="stars">★★★★★</div><p class="rt">Leggi le recensioni complete e verificate lasciate dagli autori su Talenteria.it.</p></div><div class="ra">&mdash; Emilyes (Talenteria.it)</div></div>
+<div class="rc"><div><div class="stars">★★★★★</div><p class="rt">Leggi le recensioni complete e verificate lasciate dagli autori su Talenteria.it.</p></div><div class="ra">&mdash; Antonella M. (Talenteria.it)</div></div>
+<div class="rc"><div><div class="stars">★★★★★</div><p class="rt">Leggi le recensioni complete e verificate lasciate dagli autori su Talenteria.it.</p></div><div class="ra">&mdash; Autrice verificata (Talenteria.it)</div></div>
 </div>
 </section>
 </main>
@@ -139,7 +140,7 @@ footer{background:var(--ink);color:var(--bg);padding:60px 20px 36px;border-top:3
 <p data-l="it">Cerchi una copertina su misura, cancelleria personalizzata o una grafica dedicata? Scrivimi via email, WhatsApp o seguimi sui miei canali.</p>
 <a href="mailto:studio@chiccabookdesign.com" class="mail">studio@chiccabookdesign.com</a>
 <div class="soc">
-<a href="https://wa.me" target="_blank" rel="noopener" class="pill">WhatsApp: +39 351 642 1791</a>
+<a href="https://wa.me" target="_blank" rel="noopener" class="pill">WhatsApp</a>
 <a href="https://instagram.com" target="_blank" rel="noopener" class="pill">Instagram</a>
 <a href="https://talenteria.it" target="_blank" rel="noopener" class="pill">Chicca su Talenteria (5★)</a>
 <a href="https://substack.com" target="_blank" rel="noopener" class="pill">Substack: UN-STACKED</a>
