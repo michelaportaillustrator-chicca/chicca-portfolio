@@ -223,7 +223,7 @@ h1, h2, h3, h4, p { margin-top:0; }
 .commission-copy > p:not(.eyebrow) { max-width:600px; color:#d5cdbb; line-height:1.9; }
 .commission-copy .button { margin-top:12px; }
 .commission-aside { min-height:280px; display:flex; flex-direction:column; justify-content:center; align-items:center; border:1px solid rgba(231,195,75,.45); position:relative; color:var(--gold); text-align:center; }
-.commission-mark { font-size:3rem; }
+.commission-mark { font-size:2.7rem; line-height:1; }
 .commission-aside p { margin:6px 0 24px; font-family:var(--sans); font-size:2rem; line-height:1.2; }
 .commission-line { width:70px; height:1px; background:var(--gold); }
 .about-section { display:grid; grid-template-columns:.75fr 1.25fr; gap:clamp(30px,7vw,90px); background:var(--ivory-deep); }
