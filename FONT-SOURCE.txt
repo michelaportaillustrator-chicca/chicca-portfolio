@@ -1,0 +1,9 @@
+FONT ATTRIBUTION — LEXEND
+
+Family: Lexend
+Designers and contributors: The Lexend Project Authors, including Bonnie Shaver-Troup and Thomas Jockin.
+Source distribution: Fontsource package @fontsource/lexend, version 5.0.21.
+Upstream project: https://github.com/googlefonts/lexend
+License: SIL Open Font License, Version 1.1.
+
+This website is intended to serve the font files locally from assets/fonts/ rather than requesting fonts from Google Fonts, Bunny Fonts or another remote font host.
