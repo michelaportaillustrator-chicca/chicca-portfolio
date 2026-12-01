@@ -406,3 +406,28 @@ h1, h2, h3, h4, p { margin-top:0; }
   .language-toggle { min-width: 36px; min-height: 36px; padding: 7px 8px; font-size: 10px; }
   .mobile-nav summary { width: 36px; height: 38px; }
 }
+
+/* Recovered original gold page-curl motif from the saved Canva screenshot. */
+.site-header { padding-right: clamp(110px, 11vw, 145px); }
+.site-header::after {
+  content: "";
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  width: 170px;
+  height: 95px;
+  background: url("assets/images/chicca-gold-curl-banner.webp") right bottom / 100% 100% no-repeat;
+  pointer-events: none;
+  z-index: 0;
+}
+.site-header > * { position: relative; z-index: 1; }
+
+@media (max-width: 880px) and (min-width: 701px) {
+  .site-header { padding-right: 110px; }
+  .site-header::after { width: 150px; height: auto; aspect-ratio: 617 / 345; }
+}
+
+@media (max-width: 700px) {
+  .site-header { padding-right: 52px; }
+  .site-header::after { width: 110px; height: auto; aspect-ratio: 617 / 345; }
+}
