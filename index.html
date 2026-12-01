@@ -38,6 +38,8 @@
         <a href="#contact">Contact</a>
       </nav>
 
+      <button class="language-toggle" id="language-toggle" type="button" aria-label="Switch to Italian" title="Switch to Italian">IT</button>
+
       <details class="mobile-nav">
         <summary aria-label="Open navigation menu"><span></span><span></span><span></span></summary>
         <nav aria-label="Mobile navigation">
@@ -370,5 +372,229 @@
       });
     })();
   </script>
+
+  <script>
+    (() => {
+      const languageButton = document.getElementById('language-toggle');
+      if (!languageButton) return;
+
+      const italian = {
+        "Skip to content": "Vai al contenuto",
+        "BOOK DESIGN & DIGITAL CREATIONS": "PROGETTAZIONE EDITORIALE & CREAZIONI DIGITALI",
+        "Portfolio": "Portfolio",
+        "About": "Chi sono",
+        "Commissions": "Commissioni",
+        "Contact": "Contatti",
+        "Every story deserves": "Ogni storia merita",
+        "to be seen.": "di essere vista.",
+        "Book Design & Digital Creations": "Progettazione editoriale e creazioni digitali",
+        "Custom book covers, thoughtful stationery and visual storytelling for independent authors and creative projects.": "Copertine di libri su misura, cartoleria creativa e narrazione visiva per autori indipendenti e progetti creativi.",
+        "Explore My Work": "Esplora i miei lavori",
+        "Request a Custom Design": "Richiedi un progetto personalizzato",
+        "Based in Italy": "In Italia",
+        "Working worldwide": "Collaborazioni in tutto il mondo",
+        "Featured cover": "Copertina in evidenza",
+        "Visual identity": "Identità visiva",
+        "Mood": "Atmosfera",
+        "Storytelling": "Narrazione",
+        "Thoughtful details": "Dettagli curati",
+        "THE PORTFOLIO": "IL PORTFOLIO",
+        "A world of stories": "Un mondo di storie",
+        "and details.": "e dettagli.",
+        "A selection of book covers, creative accessories and digital designs.": "Una selezione di copertine, accessori creativi e progetti grafici digitali.",
+        "Book Cover Design": "Progettazione di copertine",
+        "Visual identities shaped around each story.": "Identità visive costruite intorno a ogni storia.",
+        "Every story deserves a cover that captures its atmosphere. I create custom book covers designed to reflect each author's vision, bringing together visual identity, mood and storytelling.": "Ogni storia merita una copertina capace di catturarne l'atmosfera. Creo copertine personalizzate che riflettono la visione di ogni autore, intrecciando identità visiva, atmosfera e narrazione.",
+        "FEATURED BOOK COVER": "COPERTINA IN EVIDENZA",
+        "For author Mimi Calbert": "Per l'autrice Mimi Calbert",
+        "A cover concept designed to translate the atmosphere and emotional tone of a story into a memorable visual identity.": "Un progetto di copertina pensato per trasformare l'atmosfera e il tono emotivo di una storia in un'identità visiva riconoscibile.",
+        "Have a story of your own?": "Hai una storia tutta tua?",
+        "Bookmarks & Stationery": "Segnalibri e cartoleria",
+        "Little details for book lovers.": "Piccoli dettagli per chi ama i libri.",
+        "Little details can make reading even more special. Discover bookmarks and stationery designs created with a love for books, colours and thoughtful details.": "Anche i piccoli dettagli possono rendere la lettura ancora più speciale. Scopri segnalibri e creazioni di cartoleria ideati con amore per i libri, i colori e la cura dei particolari.",
+        "Front & back": "Fronte e retro",
+        "Front": "Fronte",
+        "Back": "Retro",
+        "Bullet Journals": "Bullet journal",
+        "Make room for inspiration.": "Fai spazio all'ispirazione.",
+        "Creative spaces to organise your days, collect ideas and make room for inspiration. Explore my bullet journal designs and printable pages.": "Spazi creativi per organizzare le tue giornate, raccogliere idee e dare spazio all'ispirazione. Scopri i miei bullet journal e le pagine stampabili.",
+        "Bullet Journal": "Bullet journal",
+        "Cover design": "Copertina",
+        "Dreams": "Sogni",
+        "Printable page": "Pagina stampabile",
+        "Notes & Lists": "Note ed elenchi",
+        "Daily Notes": "Note quotidiane",
+        "Stickers": "Adesivi",
+        "A little creativity goes a long way.": "Un pizzico di creatività fa la differenza.",
+        "Discover themed sticker collections designed to add personality to your journals, planners and creative projects.": "Scopri collezioni di adesivi tematici pensate per dare personalità a diari, planner e progetti creativi.",
+        "Looking for something unique? Custom sticker designs can also be created on request, bringing your ideas to life.": "Cerchi qualcosa di unico? Posso realizzare anche adesivi personalizzati su richiesta, dando forma alle tue idee.",
+        "Sticker collection": "Collezione di adesivi",
+        "Digital Graphics": "Grafiche digitali",
+        "Stories told through visual content.": "Storie raccontate attraverso le immagini.",
+        "Visual content created to communicate stories, moods and ideas. Explore promotional graphics and digital designs for authors, books and creative projects.": "Contenuti visivi pensati per comunicare storie, atmosfere e idee. Scopri grafiche promozionali e progetti digitali per autori, libri e iniziative creative.",
+        "Editorial promotion": "Promozione editoriale",
+        "Ebook promotion": "Promozione ebook",
+        "Atmospheric promotional visual": "Visual promozionale d'atmosfera",
+        "Personal Editorial Concepts": "Concept editoriali personali",
+        "Creative explorations in book design.": "Esplorazioni creative nel book design.",
+        "A space for personal projects, visual experiments and creative interpretations inspired by stories, literature and imagination.": "Uno spazio dedicato a progetti personali, sperimentazioni visive e interpretazioni creative ispirate a storie, letteratura e immaginazione.",
+        "Personal editorial concept": "Concept editoriale personale",
+        "LET'S CREATE TOGETHER": "CREIAMO QUALCOSA INSIEME",
+        "Custom": "Progetti",
+        "Have a story or an idea waiting to take shape? I create personalised designs developed around your vision, your needs and the identity of your project.": "Hai una storia o un'idea che aspetta di prendere forma? Creo progetti personalizzati a partire dalla tua visione, dalle tue esigenze e dall'identità del tuo progetto.",
+        "From book covers to promotional graphics and creative accessories, every commission begins with a conversation.": "Dalle copertine alle grafiche promozionali e agli accessori creativi, ogni progetto su commissione nasce da una conversazione.",
+        "Made around": "Pensato intorno",
+        "your story.": "alla tua storia.",
+        "A LITTLE ABOUT ME": "QUALCOSA SU DI ME",
+        "About Chicca": "Chi è Chicca",
+        "Every story deserves to be seen.": "Ogni storia merita di essere vista.",
+        "Hi! I'm Chicca Porta, a reader, a creative soul and a digital graphic designer with a special love for stories.": "Ciao! Sono Chicca Porta: lettrice, anima creativa e graphic designer digitale, con un amore speciale per le storie.",
+        "Books have always been a source of inspiration for me. I love getting lost in fictional worlds, discovering unforgettable characters and imagining the emotions hidden between the pages.": "I libri sono sempre stati una fonte d'ispirazione. Amo perdermi nei mondi immaginari, scoprire personaggi indimenticabili e immaginare le emozioni nascoste tra le pagine.",
+        "That's what inspires my creative work.": "È da qui che nasce il mio lavoro creativo.",
+        "I create book covers and digital illustrations, helping independent authors turn the worlds they've imagined into visual identities that readers can connect with.": "Creo copertine e illustrazioni digitali, aiutando gli autori indipendenti a trasformare i mondi che hanno immaginato in identità visive capaci di entrare in sintonia con i lettori.",
+        "My creative focus gravitates towards Romance and Fantasy, but I'm always curious about new genres, new characters and new worlds to explore.": "La mia sensibilità creativa si orienta soprattutto verso Romance e Fantasy, ma sono sempre curiosa di esplorare nuovi generi, personaggi e mondi.",
+        "More Than Just a Pretty Cover": "Molto più di una bella copertina",
+        "Every project begins with a conversation. I want to understand your story, its atmosphere, its characters and, most importantly, what makes it yours.": "Ogni progetto comincia con una conversazione. Voglio conoscere la tua storia, la sua atmosfera, i suoi personaggi e, soprattutto, ciò che la rende unica e tua.",
+        "From complete book covers (front, back and spine) to character illustrations and promotional graphics for your book launch, I love creating visual elements that work together and tell a coherent story.": "Dalle copertine complete (fronte, retro e dorso) alle illustrazioni dei personaggi e alle grafiche promozionali per il lancio del libro, amo creare elementi visivi coordinati che raccontino una storia coerente.",
+        "I also create custom bookmarks, stickers, stationery and creative designs, bringing individual ideas to life through carefully crafted visual details.": "Realizzo anche segnalibri personalizzati, adesivi, cartoleria e creazioni grafiche, dando vita a idee originali attraverso dettagli visivi curati.",
+        "I believe in collaboration, listening and exchanging ideas. Your vision matters, and my job is to help bring it to life with creativity, sensitivity and attention to detail.": "Credo nella collaborazione, nell'ascolto e nello scambio di idee. La tua visione conta: il mio compito è aiutarla a prendere forma con creatività, sensibilità e attenzione ai dettagli.",
+        "A Little Creativity, a Little Tea, and a Lot of Imagination.": "Un po' di creatività, un po' di tè e tanta immaginazione.",
+        "Sometimes characters have a way of becoming real in my head long before they appear on the screen. And that's probably where the magic begins.": "A volte i personaggi diventano reali nella mia testa molto prima di apparire sullo schermo. E probabilmente è proprio lì che comincia la magia.",
+        "I don't just design images. I sew the perfect outfit for your story, one pixel at a time.": "Non mi limito a progettare immagini. Cucio l'abito perfetto per la tua storia, un pixel alla volta.",
+        "Have a story waiting to be seen? Let's create something beautiful together.": "Hai una storia che aspetta di essere vista? Creiamo insieme qualcosa di bello.",
+        "GET IN TOUCH": "CONTATTI",
+        "Let's talk": "Parliamo",
+        "about your story.": "della tua storia.",
+        "Get in Touch": "Scrivimi",
+        "Let's Talk on WhatsApp": "Parliamone su WhatsApp",
+        "Visit My Ko-fi Shop": "Visita il mio shop Ko-fi",
+        "Explore Digital Products": "Scopri i prodotti digitali",
+        "Chicca Digital Graphics and Cover": "Chicca Digital Graphics e Cover",
+        "Telegram Channel": "Canale Telegram",
+        "Book Design & Crafts": "Progettazione editoriale e creazioni",
+        "Based in Italy · Working worldwide": "In Italia · Collaborazioni in tutto il mondo",
+        "Privacy Policy": "Informativa Privacy",
+        "Portfolio image": "Immagine del portfolio"
+      };
+
+      const translatedAttributes = {
+        "Chicca Porta home": "Homepage Chicca Porta",
+        "CMP — Book Design & Crafts logo": "Logo CMP — Book Design & Crafts",
+        "Main navigation": "Navigazione principale",
+        "Open navigation menu": "Apri il menu di navigazione",
+        "Mobile navigation": "Navigazione mobile",
+        "Creative focus": "Approccio creativo",
+        "Social profiles": "Profili social",
+        "Portfolio image preview": "Anteprima immagine del portfolio",
+        "Close image preview": "Chiudi l'anteprima dell'immagine",
+        "View The Double cover image": "Visualizza la copertina di The Double",
+        "View Shards of Ice cover image": "Visualizza la copertina di Shards of Ice",
+        "View Ultima Fermata cover image": "Visualizza la copertina di Ultima Fermata",
+        "View A Girl With a Simple Life cover image": "Visualizza la copertina di A Girl With a Simple Life",
+        "View White Christmas bookmark front": "Visualizza il fronte del segnalibro White Christmas",
+        "View White Christmas bookmark back": "Visualizza il retro del segnalibro White Christmas",
+        "View THOW (The Heart of Wonderland) bookmark front": "Visualizza il fronte del segnalibro THOW (The Heart of Wonderland)",
+        "View THOW (The Heart of Wonderland) bookmark back": "Visualizza il retro del segnalibro THOW (The Heart of Wonderland)",
+        "View Bullet Journal cover": "Visualizza la copertina del Bullet Journal",
+        "View yellow printable journal page": "Visualizza la pagina stampabile gialla",
+        "View green printable journal page": "Visualizza la pagina stampabile verde",
+        "View lilac printable journal page": "Visualizza la pagina stampabile lilla",
+        "View Vintage Writing sticker sheet": "Visualizza il foglio adesivi Vintage Writing",
+        "View Christmas Boxes sticker sheet": "Visualizza il foglio adesivi Christmas Boxes",
+        "View Fiori and Anima promotional graphic": "Visualizza la grafica promozionale Fiori & Anima",
+        "View Shards of Ice ebook promotional graphic": "Visualizza la grafica promozionale ebook di Shards of Ice",
+        "View Shards of Ice atmospheric promotional flatlay": "Visualizza la composizione promozionale d'atmosfera di Shards of Ice",
+        "View Frankenstein personal editorial concept": "Visualizza il concept editoriale personale Frankenstein",
+        "The Double — book cover design by Chicca Porta for author Mimi Calbert": "The Double — copertina progettata da Chicca Porta per l'autrice Mimi Calbert",
+        "The Double book cover, designed for Mimi Calbert": "Copertina di The Double, realizzata per Mimi Calbert",
+        "Shards of Ice book cover, designed for Emilyes": "Copertina di Shards of Ice, realizzata per Emilyes",
+        "Ultima Fermata book cover, designed for Liz Everall Alvorada": "Copertina di Ultima Fermata, realizzata per Liz Everall Alvorada",
+        "A Girl With a Simple Life book cover, designed for Anna Penteras": "Copertina di A Girl With a Simple Life, realizzata per Anna Penteras",
+        "White Christmas bookmark front with a snowy Christmas scene, a tree and a snowman": "Fronte del segnalibro White Christmas con paesaggio innevato, albero e pupazzo di neve",
+        "White Christmas bookmark back with a decorative Advent-style number list": "Retro del segnalibro White Christmas con numeri decorativi ispirati al calendario dell'Avvento",
+        "THOW (The Heart of Wonderland) bookmark front with red roses, petals and playing cards": "Fronte del segnalibro THOW (The Heart of Wonderland) con rose rosse, petali e carte da gioco",
+        "THOW (The Heart of Wonderland) bookmark back featuring the four playing-card suits": "Retro del segnalibro THOW (The Heart of Wonderland) con i quattro semi delle carte da gioco",
+        "Watercolour Bullet Journal cover with books, flowers and a purple ribbon": "Copertina ad acquerello per Bullet Journal con libri, fiori e nastro viola",
+        "Printable dotted journal page with a golden-yellow header and floral quote": "Pagina puntinata stampabile con intestazione giallo oro e frase floreale",
+        "Printable dotted journal checklist page with a soft green header": "Pagina puntinata stampabile per liste, con intestazione verde tenue",
+        "Printable dotted journal checklist page with a lilac header and botanical decoration": "Pagina puntinata stampabile per liste, con intestazione lilla e decorazioni botaniche",
+        "Vintage Writing Sticker sheet with quills, typewriters, paper and antique stationery": "Foglio di adesivi Vintage Writing con penne, macchine da scrivere, carta e cartoleria rétro",
+        "Christmas Boxes sticker sheet with colourful wrapped gifts and ribbons": "Foglio di adesivi Christmas Boxes con pacchi regalo colorati e nastri",
+        "Promotional graphic for Fiori & Anima by Antonella Morone, featuring a mobile phone mockup": "Grafica promozionale per Fiori & Anima di Antonella Morone, con mockup di smartphone",
+        "Square promotional graphic for Shards of Ice, showing the ebook on phone and tablet": "Grafica promozionale quadrata per Shards of Ice, con ebook su smartphone e tablet",
+        "Atmospheric Shards of Ice promotional flatlay with the book, coffee, blue flowers and flames": "Composizione promozionale d'atmosfera per Shards of Ice, con libro, caffè, fiori blu e fiamme",
+        "Frankenstein personal book-cover concept by Chicca Porta": "Concept personale di copertina Frankenstein di Chicca Porta"
+      };
+
+      const pageTitles = {
+        en: "Chicca Porta | Book Design & Digital Creations",
+        it: "Chicca Porta | Progettazione editoriale e creazioni digitali"
+      };
+      const descriptions = {
+        en: "Chicca Porta — book cover design, stationery, printable journals, stickers and digital graphics for stories and independent authors.",
+        it: "Chicca Porta — copertine di libri, cartoleria, bullet journal stampabili, adesivi e grafiche digitali per storie e autori indipendenti."
+      };
+
+      const textNodes = [];
+      const walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
+      let node;
+      while ((node = walker.nextNode())) {
+        if (node.parentElement && !node.parentElement.closest('script, style')) textNodes.push({node, original: node.textContent});
+      }
+
+      const attributes = [];
+      document.querySelectorAll('[aria-label], img[alt]').forEach((element) => {
+        ['aria-label', 'alt'].forEach((name) => {
+          if (element.hasAttribute(name)) attributes.push({element, name, original: element.getAttribute(name)});
+        });
+      });
+
+      function setLanguage(language) {
+        textNodes.forEach(({node, original}) => {
+          const key = original.trim();
+          const translated = language === 'it' ? italian[key] : null;
+          if (!translated) {
+            node.textContent = original;
+            return;
+          }
+          const leading = original.match(/^\s*/)?.[0] || '';
+          const trailing = original.match(/\s*$/)?.[0] || '';
+          node.textContent = leading + translated + trailing;
+        });
+
+        attributes.forEach(({element, name, original}) => {
+          element.setAttribute(name, language === 'it' && translatedAttributes[original] ? translatedAttributes[original] : original);
+        });
+
+        document.documentElement.lang = language;
+        document.title = pageTitles[language];
+        const description = document.querySelector('meta[name="description"]');
+        if (description) description.setAttribute('content', descriptions[language]);
+        const ogTitle = document.querySelector('meta[property="og:title"]');
+        if (ogTitle) ogTitle.setAttribute('content', pageTitles[language]);
+        const ogDescription = document.querySelector('meta[property="og:description"]');
+        if (ogDescription) ogDescription.setAttribute('content', descriptions[language]);
+
+        languageButton.textContent = language === 'en' ? 'IT' : 'EN';
+        languageButton.setAttribute('aria-label', language === 'en' ? 'Passa all’italiano' : 'Switch to English');
+        languageButton.setAttribute('title', language === 'en' ? 'Passa all’italiano' : 'Switch to English');
+
+        try { localStorage.setItem('chicca-portfolio-language', language); } catch (_) {}
+      }
+
+      let initialLanguage = 'en';
+      try {
+        const saved = localStorage.getItem('chicca-portfolio-language');
+        if (saved === 'en' || saved === 'it') initialLanguage = saved;
+      } catch (_) {}
+
+      languageButton.addEventListener('click', () => {
+        setLanguage(document.documentElement.lang === 'en' ? 'it' : 'en');
+      });
+
+      setLanguage(initialLanguage);
+    })();
+  </script>
+
 </body>
 </html>
