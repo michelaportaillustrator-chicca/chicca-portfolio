@@ -562,6 +562,20 @@
           node.textContent = leading + translated + trailing;
         });
 
+        // Keep the Italian subtitle on two intentional, balanced lines.
+        const heroLead = document.querySelector('.hero-lead');
+        if (heroLead) {
+          if (language === 'it') {
+            heroLead.replaceChildren(
+              document.createTextNode('Progettazione editoriale'),
+              document.createElement('br'),
+              document.createTextNode('e creazioni digitali')
+            );
+          } else {
+            heroLead.textContent = 'Book Design & Digital Creations';
+          }
+        }
+
         attributes.forEach(({element, name, original}) => {
           element.setAttribute(name, language === 'it' && translatedAttributes[original] ? translatedAttributes[original] : original);
         });
