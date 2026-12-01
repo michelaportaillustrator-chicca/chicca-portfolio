@@ -13,8 +13,14 @@
   --sans: "Lexend", "Avenir Next", "Segoe UI", Arial, sans-serif;
 }
 
-/* Locally hosted Lexend WOFF2. The regular cut is bundled; browser weight synthesis
-   is enabled until the remaining official static cuts are added. */
+/* Locally hosted Lexend WOFF2 static cuts from Fontsource 5.0.21. */
+@font-face {
+  font-family: "Lexend";
+  src: url("assets/fonts/lexend-latin-300-normal.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+}
 @font-face {
   font-family: "Lexend";
   src: url("assets/fonts/lexend-latin-400-normal.woff2") format("woff2");
@@ -22,7 +28,28 @@
   font-weight: 400;
   font-display: swap;
 }
-html { font-synthesis: weight style; }
+@font-face {
+  font-family: "Lexend";
+  src: url("assets/fonts/lexend-latin-500-normal.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Lexend";
+  src: url("assets/fonts/lexend-latin-600-normal.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Lexend";
+  src: url("assets/fonts/lexend-latin-700-normal.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+}
+html { font-synthesis: style; }
 
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; scroll-padding-top: 7rem; }

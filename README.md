@@ -24,11 +24,11 @@ This website is a portfolio and contact point. It has no accounts, shopping cart
 - `privacy.html` — alternate root-level copy of the privacy notice
 - `whatsapp/index.html` — short WhatsApp redirect
 - `assets/images/` — optimized portfolio artwork and brand images
-- `assets/fonts/` — bundled Lexend Regular WOFF2 font
+- `assets/fonts/` — bundled Lexend WOFF2 font weights 300, 400, 500, 600 and 700
 - `FONT-LICENSE.txt` and `FONT-SOURCE.txt` — font licence and attribution
 - `robots.txt`, `sitemap.xml`, `.nojekyll`
 
-The site references one local Lexend Regular (400) file; other weights are synthesized by the browser until additional official cuts are added. No remote font stylesheet, analytics script, ad pixel or embedded social widget is included.
+The site self-hosts Lexend Latin WOFF2 static cuts at weights 300, 400, 500, 600 and 700. No remote font stylesheet, analytics script, ad pixel or embedded social widget is included.
 
 ## Domain and email
 
