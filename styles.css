@@ -164,6 +164,11 @@ h1, h2, h3, h4, p { margin-top:0; }
 .ai-free-section h2 em { color:var(--gold); }
 .ai-free-statement { margin:18px 0 8px; color:var(--gold); font-size:.9rem; font-weight:600; letter-spacing:.08em; text-transform:uppercase; }
 .ai-free-description { max-width:650px; margin:0 auto; color:#d5cdbb; font-size:14px; line-height:1.85; }
+.ai-en-mobile-break { display:none; }
+@media (min-width:701px) {
+  html[lang="it"] .ai-free-section h2 { font-size:clamp(22px,3vw,30px); white-space:nowrap; }
+  html[lang="it"] .ai-free-description { max-width:760px; }
+}
 .section-heading { max-width:660px; margin:0 auto 75px; text-align:center; }
 .section-heading h2 { font-size:48px; }
 .section-intro { max-width:480px; margin:18px auto 0; color:var(--soft-ink); }
@@ -307,6 +312,7 @@ h1, h2, h3, h4, p { margin-top:0; }
   .intro-band p { font-size:.61rem; letter-spacing:.08em; }
   .intro-band span { padding:0 .35rem; }
   .ai-free-section { padding:42px 22px; }
+  html[lang="en"] .ai-en-mobile-break { display:block; }
   .ai-free-section h2 { font-size:30px; }
   .ai-free-statement { font-size:.76rem; letter-spacing:.045em; }
   .ai-free-description { max-width:34rem; }
