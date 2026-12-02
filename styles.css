@@ -157,6 +157,13 @@ h1, h2, h3, h4, p { margin-top:0; }
 .intro-band { padding:18px 20px; background:#17150f; color:var(--gold); text-align:center; border-block:1px solid var(--muted-gold); }
 .intro-band p { margin:0; font-size:12px; font-weight:400; letter-spacing:.13em; text-transform:uppercase; }
 .intro-band span { padding:0 1rem; color:#f0dd9a; }
+.ai-free-section { padding:clamp(42px,6vw,72px) 24px; background:#0b0b0b; color:var(--ivory); text-align:center; border-block:1px solid var(--gold); }
+.ai-free-inner { max-width:760px; margin:0 auto; }
+.ai-free-section .eyebrow { color:var(--gold); }
+.ai-free-section h2 { margin:0; color:var(--ivory); font-size:clamp(30px,4vw,42px); font-weight:500; line-height:1.2; }
+.ai-free-section h2 em { color:var(--gold); }
+.ai-free-statement { margin:18px 0 8px; color:var(--gold); font-size:.9rem; font-weight:600; letter-spacing:.08em; text-transform:uppercase; }
+.ai-free-description { max-width:650px; margin:0 auto; color:#d5cdbb; font-size:14px; line-height:1.85; }
 .section-heading { max-width:660px; margin:0 auto 75px; text-align:center; }
 .section-heading h2 { font-size:48px; }
 .section-intro { max-width:480px; margin:18px auto 0; color:var(--soft-ink); }
@@ -299,6 +306,10 @@ h1, h2, h3, h4, p { margin-top:0; }
   .intro-band { padding:14px 12px; }
   .intro-band p { font-size:.61rem; letter-spacing:.08em; }
   .intro-band span { padding:0 .35rem; }
+  .ai-free-section { padding:42px 22px; }
+  .ai-free-section h2 { font-size:30px; }
+  .ai-free-statement { font-size:.76rem; letter-spacing:.045em; }
+  .ai-free-description { max-width:34rem; }
   .section-heading { margin-bottom:54px; }
   .category-block { padding-bottom:48px; margin-bottom:48px; }
   .category-heading h3 { font-size:26px; }
