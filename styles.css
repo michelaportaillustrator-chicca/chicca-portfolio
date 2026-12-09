@@ -496,14 +496,17 @@ h1, h2, h3, h4, p { margin-top:0; }
   border: 1px solid var(--line);
   box-shadow: 0 12px 30px rgba(0,0,0,.08);
 }
-.business-card-item .image-link {
-  display: block;
-  outline-offset: 3px;
+.business-card-artwork {
+  width: 100%;
+  overflow: hidden;
+  border: 1px solid rgba(23,21,17,.12);
 }
-.business-card-item img {
+.business-card-artwork img {
+  display: block;
   width: 100%;
   height: auto;
-  border: 1px solid rgba(23,21,17,.12);
+  margin: 0;
+  padding: 0;
 }
 .business-card-item figcaption {
   margin-top: 12px;
