@@ -451,3 +451,74 @@ h1, h2, h3, h4, p { margin-top:0; }
   .site-header { padding-right: 52px; }
   .site-header::after { width: 110px; height: auto; aspect-ratio: 617 / 345; }
 }
+
+
+/* Business card section — placed immediately after Contact and before the footer. */
+.business-card-section {
+  background: radial-gradient(circle at 50% 0, rgba(231,195,75,.12), transparent 42%), var(--ivory-deep);
+  border-top: 1px solid var(--line);
+}
+.business-card-heading {
+  max-width: 720px;
+  margin: 0 auto 38px;
+  text-align: center;
+}
+.business-card-heading h2 {
+  margin: 0;
+  color: var(--black);
+  font-family: var(--sans);
+  font-size: clamp(2rem, 4vw, 2.8rem);
+  font-weight: 600;
+  letter-spacing: -.035em;
+  line-height: 1.12;
+}
+.business-card-heading h2 em {
+  color: #9b7a24;
+  font-weight: 400;
+}
+.business-card-intro {
+  max-width: 540px;
+  margin: 16px auto 0;
+  color: var(--soft-ink);
+}
+.business-card-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: start;
+  gap: clamp(18px, 3vw, 34px);
+  max-width: 1000px;
+  margin: 0 auto;
+}
+.business-card-item {
+  margin: 0;
+  padding: clamp(10px, 1.5vw, 16px);
+  background: #fff;
+  border: 1px solid var(--line);
+  box-shadow: 0 12px 30px rgba(0,0,0,.08);
+}
+.business-card-item .image-link {
+  display: block;
+  outline-offset: 3px;
+}
+.business-card-item img {
+  width: 100%;
+  height: auto;
+  border: 1px solid rgba(23,21,17,.12);
+}
+.business-card-item figcaption {
+  margin-top: 12px;
+  color: #8a7130;
+  font-size: .72rem;
+  font-weight: 500;
+  letter-spacing: .16em;
+  text-align: center;
+  text-transform: uppercase;
+}
+@media (max-width: 700px) {
+  .business-card-heading { margin-bottom: 28px; }
+  .business-card-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+    max-width: 520px;
+  }
+}
