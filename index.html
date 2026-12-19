@@ -1,18 +1,18 @@
 <!doctype html>
-<html lang="en">
+<html lang="it">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#080808">
-  <meta name="description" content="Chicca Porta — AI-free book cover design and original digital artwork for independent authors, including stationery, journals and stickers.">
+  <meta name="description" content="Chicca Porta — copertine e creazioni digitali originali senza immagini generate con l’AI, per autori indipendenti: cartoleria, bullet journal e adesivi.">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Chicca Porta | Book Design & Digital Creations">
-  <meta property="og:description" content="AI-free book cover design and original digital artwork for independent authors, including stationery, journals and stickers.">
+  <meta property="og:title" content="Chicca Porta | Progettazione editoriale e creazioni digitali">
+  <meta property="og:description" content="Chicca Porta — copertine e creazioni digitali originali senza immagini generate con l’AI, per autori indipendenti: cartoleria, bullet journal e adesivi.">
   <meta property="og:url" content="https://chiccabookdesign.com/">
   <meta property="og:image" content="https://chiccabookdesign.com/assets/images/the-double.webp">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="canonical" href="https://chiccabookdesign.com/">
-  <title>Chicca Porta | Book Design & Digital Creations</title>
+  <title>Chicca Porta | Progettazione editoriale e creazioni digitali</title>
   <link rel="icon" type="image/webp" href="assets/images/chicca-porta-logo.webp">
   <link rel="stylesheet" href="styles.css">
 </head>
@@ -38,7 +38,7 @@
         <a href="#contact">Contact</a>
       </nav>
 
-      <button class="language-toggle" id="language-toggle" type="button" aria-label="Switch to Italian" title="Switch to Italian">IT</button>
+      <button class="language-toggle" id="language-toggle" type="button" aria-label="Switch to English" title="Switch to English">EN</button>
 
       <details class="mobile-nav">
         <summary aria-label="Open navigation menu"><span></span><span></span><span></span></summary>
@@ -654,12 +654,12 @@
         languageButton.setAttribute('aria-label', language === 'en' ? 'Passa all’italiano' : 'Switch to English');
         languageButton.setAttribute('title', language === 'en' ? 'Passa all’italiano' : 'Switch to English');
 
-        try { localStorage.setItem('chicca-portfolio-language', language); } catch (_) {}
+        try { localStorage.setItem('chicca-portfolio-language-v2', language); } catch (_) {}
       }
 
-      let initialLanguage = 'en';
+      let initialLanguage = 'it';
       try {
-        const saved = localStorage.getItem('chicca-portfolio-language');
+        const saved = localStorage.getItem('chicca-portfolio-language-v2');
         if (saved === 'en' || saved === 'it') initialLanguage = saved;
       } catch (_) {}
 
